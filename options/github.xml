@@ -1,0 +1,13 @@
+<application>
+  <component name="GithubAccounts">
+    <account name="Chieffo" id="c7411f6c-11f6-4a1f-aed8-0ad76bac9cbb">
+      <server host="github.com" />
+    </account>
+    <account name="ygj6" id="cf53aaa0-b2b7-4fca-b52e-8922380db952">
+      <server host="github.com" />
+    </account>
+    <account name="Chieffo2021" id="b81b0371-374a-484b-b99d-cb771c75c5e3">
+      <server host="github.com" />
+    </account>
+  </component>
+</application>

@@ -1,0 +1,10 @@
+<application>
+  <component name="NodeJsLocalInterpreterManager">
+    <local-interpreter path="/usr/local/bin/node">
+      <version-cache version="20.15.0" last-modified="1758078623756" />
+    </local-interpreter>
+    <local-interpreter path="$USER_HOME$/.bun/bin/bun">
+      <version-cache version="1.0.22" last-modified="1704847338000" />
+    </local-interpreter>
+  </component>
+</application>

@@ -1,0 +1,19 @@
+de.ax.powermode
+org.toml.lang
+com.intellij.ideolog
+com.markskelton.one-dark-theme
+Statistic
+String Manipulation
+AceJump
+com.hand.ikunProgress
+com.intellij.kubernetes
+ru.adelf.idea.dotenv
+org.intellij.prisma
+com.alibabacloud.intellij.cosy
+me.rerere.unocss-intellij
+com.github.dinbtechit.jetbrainsnestjs
+com.nekofar.milad.intellij.nestjs
+com.mallowigi
+zielu.gittoolbox
+mobi.hsz.idea.gitignore
+izhangzhihao.rainbow.brackets

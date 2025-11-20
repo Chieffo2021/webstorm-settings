@@ -1,0 +1,18 @@
+<application>
+  <component name="ProjectManager">
+    <defaultProject>
+      <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.rainbow.brackets.indent&quot;
+  }
+}</component>
+      <component name="VcsDirectoryMappings" defaultProject="true" />
+      <component name="WindowStateProjectService">
+        <state x="229" y="91" key="SettingsEditor" timestamp="1722312061347">
+          <screen x="0" y="0" width="1440" height="900" />
+        </state>
+        <state x="229" y="91" key="SettingsEditor/0.0.1440.900" timestamp="1722312061347" />
+      </component>
+    </defaultProject>
+  </component>
+</application>

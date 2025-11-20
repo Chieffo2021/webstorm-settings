@@ -1,0 +1,30 @@
+<application>
+  <component name="Trusted.Paths">
+    <option name="TRUSTED_PROJECT_PATHS">
+      <map>
+        <entry key="$USER_HOME$/Desktop" value="true" />
+        <entry key="$USER_HOME$/Documents/project/algorithm" value="true" />
+        <entry key="$USER_HOME$/Documents/project/book-management-system-backend" value="true" />
+        <entry key="$USER_HOME$/Documents/project/core-vapor" value="true" />
+        <entry key="$USER_HOME$/Documents/project/idea-forge" value="true" />
+        <entry key="$USER_HOME$/Documents/project/images" value="true" />
+        <entry key="$USER_HOME$/Documents/project/lodash" value="true" />
+        <entry key="$USER_HOME$/Documents/project/meeting_room_booking_system_backend" value="true" />
+        <entry key="$USER_HOME$/Documents/project/meeting_room_booking_system_frontend_user" value="true" />
+        <entry key="$USER_HOME$/Documents/project/mini-vue" value="true" />
+        <entry key="$USER_HOME$/Documents/project/nest-demo" value="true" />
+        <entry key="$USER_HOME$/Documents/project/oss-evaluation-service" value="true" />
+        <entry key="$USER_HOME$/Documents/project/teable" value="true" />
+        <entry key="$USER_HOME$/Documents/project/vitepress" value="true" />
+        <entry key="$USER_HOME$/Downloads/nestjs-course-code-main" value="true" />
+      </map>
+    </option>
+  </component>
+  <component name="Trusted.Paths.Settings">
+    <option name="TRUSTED_PATHS">
+      <list>
+        <option value="$USER_HOME$/Documents/project" />
+      </list>
+    </option>
+  </component>
+</application>

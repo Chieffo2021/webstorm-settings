@@ -1,0 +1,9 @@
+<templateSet group="JavaScript">
+  <template name="slp" value="await new Promise(r =&gt; setTimeout(r, $time$)); // sleep time" description="await sleep time" toReformat="false" toShortenFQNames="true">
+    <variable name="time" expression="" defaultValue="" alwaysStopAt="true" />
+    <context>
+      <option name="JAVA_SCRIPT" value="true" />
+      <option name="TypeScript" value="true" />
+    </context>
+  </template>
+</templateSet>

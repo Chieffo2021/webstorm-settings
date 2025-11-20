@@ -1,0 +1,10 @@
+<application>
+  <component name="PowerModeII">
+    <option name="customBamImageFolder" value="/" />
+    <option name="customFlameImageFolder" value="/" />
+    <option name="flamesEnabled" value="false" />
+    <option name="isBamEnabled" value="false" />
+    <option name="isPowerIndicatorEnabled" value="false" />
+    <option name="soundsFolder" value="/" />
+  </component>
+</application>
